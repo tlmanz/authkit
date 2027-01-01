@@ -3,7 +3,7 @@ module github.com/tlmanz/authkit/v2
 go 1.25.0
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gorilla/sessions v1.4.0
 	github.com/markbates/goth v1.82.0
 	github.com/pquerna/otp v1.5.0
